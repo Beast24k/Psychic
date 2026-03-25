@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Psychic Khloe</title>
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script>
+  emailjs.init("aR19219iWkvYG_qCW");
+</script>
+</head>
+
+<body>
+
+<header class="header">
+  <img src="khloe.jpg" alt="Psychic">
+  <h1>Psychic Khloe</h1>
+  <p>Love • Career • Spiritual Guidance</p>
+</header>
+
+<div class="chat-bubble">
+  💬 Khloe is online
+</div>
+
+<div id="viewer-count" class="viewer-count"></div>
+
+<div class="stars"></div>
+<div class="twinkling"></div>
+
+<section class="section">
+  <h2>🔮 Services & Prices</h2>
+  <ul class="services">
+    <li>
+      <strong>Tarot Card Reading</strong> - $25<br>
+      In-depth insight into your future and decisions
+    </li>
+    <li>
+      <strong>Love & Relationship Advice</strong> - $30<br>
+      Guidance on love, relationships, and emotional clarity
+    </li>
+    <li>
+      <strong>Career Guidance</strong> - $35<br>
+      Advice on work, career decisions, and financial opportunities
+    </li>
+    <li>
+      <strong>Spiritual Consultation</strong> - $40<br>
+      General spiritual guidance, energy reading, and clarity
+    </li>
+  </ul>
+</section>
+
+<section class="section">
+  <h2>⭐ Live Reviews (4.8 ★)</h2>
+  <div class="review-container" id="reviews"></div>
+</section>
+
+<section class="section">
+  <h2>📅 Book a Session</h2>
+  <form id="booking-form">
+    <input type="text" name="user_name" placeholder="Your Name" required>
+    <input type="text" name="user_contact" placeholder="Phone / WhatsApp" required>
+    <input type="date" name="session_date" required>
+    <select name="service" required>
+      <option value="">Select a Service</option>
+      <option value="Tarot Card Reading">$25 - Tarot Card Reading</option>
+      <option value="Love & Relationship Advice">$30 - Love & Relationship Advice</option>
+      <option value="Career Guidance">$35 - Career Guidance</option>
+      <option value="Spiritual Consultation">$40 - Spiritual Consultation</option>
+    </select>
+    <button type="submit">Book Now</button>
+  </form>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
